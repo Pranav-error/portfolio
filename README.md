@@ -102,6 +102,55 @@ Then open `http://localhost:8080` in your browser.
 
 ---
 
+## Use This as Your Own Portfolio
+
+Want to fork this and make it yours? Here's exactly what to change:
+
+### 1. Fork & clone
+
+```bash
+# Fork via GitHub UI, then:
+git clone https://github.com/<your-username>/portfolio.git
+cd portfolio
+```
+
+### 2. Update your name & title
+
+Open `index.html` and search for `Pranav` — replace every occurrence with your name. The menu bar title, desktop label, and about window all pull from there.
+
+In `script.js`, find the `neofetch` command output (search for `neofetch`) and update the name, role, and stats block to match your background.
+
+### 3. Swap in your projects
+
+In `script.js`, search for `project-data` or the project window content and replace the four case studies with your own. Each project entry has:
+- **Title** — the window heading
+- **Description** — one-line summary
+- **Tags** — tech stack chips
+- **Metrics** — key numbers / stats
+- **Body** — rich HTML content shown inside the window
+
+### 4. Update the terminal filesystem
+
+In `terminal.js`, search for `virtualFS` — this is the fake directory tree the terminal navigates. Edit the files and folders to reflect your own skills, experience, and contact info.
+
+### 5. Add your music (optional)
+
+Replace the audio files referenced in `index.html` under the music player section with your own tracks (MP3/OGG). Update the track titles and artist names in the same block.
+
+### 6. Replace wallpapers (optional)
+
+Drop your own `wallpaper-*.png` files into the root folder (1920×1080 recommended) and update the wallpaper list in `script.js` (search for `wallpapers`).
+
+### 7. Deploy for free
+
+| Platform | Command |
+|---|---|
+| **GitHub Pages** | Push to `main`, enable Pages in repo settings → source: `/ (root)` |
+| **Vercel** | `npx vercel` in the project folder |
+| **Netlify** | Drag the folder onto [netlify.com/drop](https://app.netlify.com/drop) |
+
+---
+
 ## Project Structure
 
 ```
